@@ -1,6 +1,6 @@
 # Agente cotizador de importación
 
-Agente construido con **Microsoft Foundry (Azure AI Projects 2.4.0) + Python**,
+Agente construido con **Microsoft Foundry (Azure AI) + Python**,
 para el trabajo final del microprograma "Agentes de IA con Microsoft Foundry + Python".
 
 ## El problema
